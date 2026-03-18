@@ -119,8 +119,76 @@ a{
     width: calc( (100% - 60px) / 3);
     flex-direction: column;
 }
-body{
-    
-    background-color: rgb(71, 71, 236);
+ body{
+        background-color: rgb(255, 255, 255);
+    }
+
 }
+
+.best-sellers .item{
+    text-align: left;
+    width: calc (100% - (3*30px) / 4 )
+}
+.best-sellers .row{
+    gap: 30px;
+}
+.best-sellers h2{
+    padding-top: 80px;
+    font-size: 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-align: center;
+}
+.best-sellers .itemcontent{
+margin-top: 24px;
+
+}
+.best-sellers h3{
+        font-family: var(--primaryfont);
+
+    font-size:22px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+    font-family: var(--primaryfont);
+}
+.best-sellers .price{
+
+    font-size: 22px;
+    font-weight: 500px;
+}
+.best-sellers .discribtion{
+    margin-top: 24px;
+    color: #807F86;
+    width: 80%;
+line-height: 22px;
+}
+.best-sellers .addtobtn{
+    margin-top: 38px;
+padding: 15px 81px;
+background-color: white;
+border: 1px solid black ;
+letter-spacing: 2px;
+font-weight: 600px;
+width: 100%;
+}
+
+@media screen and (min-width: 0px) and (max-width: 400px) { 
+    .best-sellers .item{
+        width: 100%;
+    }
+}
+
+@media screen and (min-width: 400px) and (max-width: 700px) { 
+    .best-sellers .item{
+        width: calc((100% - 30%) / 2);
+    }
+}
+
+@media screen and (min-width: 700px) and (max-width: 900px) { 
+    .best-sellers .item{
+        width: calc((100% - 30%) / 3);
+    }
 }
